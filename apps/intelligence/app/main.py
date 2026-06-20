@@ -10,6 +10,8 @@ from slowapi.util import get_remote_address
 
 from app.routers import analyze, chat, coaching, health, savings, ws_chat
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 logger = logging.getLogger(__name__)
 
